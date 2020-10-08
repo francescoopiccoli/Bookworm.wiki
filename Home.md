@@ -1,0 +1,19 @@
+Welcome to the Virtual-Library wiki!
+
+Product flyer: https://docs.google.com/presentation/d/1iFRF-IeUADAyhQ46HNJl0bKzT9LDGe9vXl5J0cMcOn4/edit#slide=id.g53bdf91558_0_0
+
+Bookworm is a software that allows you to create your own virtual library, to keep track of your readings and your favourite books.
+
+Add or remove books from the library
+Add tags
+Add information to a book
+Rate books and rank them
+Create your lists
+
+Bookworm allows you to discover new books, by searching them by category, author or name.
+
+Search new books by author
+Search new books by category
+See book charts and top trending books
+Save books and put them in your to-read list
+
