@@ -1,6 +1,9 @@
 Welcome to the Virtual-Library wiki!
+### Project report:
+https://docs.google.com/document/d/1PcBUz4Nr7Es77LRAxVBN1VMQY1Lk2TbgOiRd1B_wxFs/edit?usp=sharing
 
-### Product flyer: https://docs.google.com/presentation/d/1iFRF-IeUADAyhQ46HNJl0bKzT9LDGe9vXl5J0cMcOn4/edit#slide=id.g53bdf91558_0_0
+### Product flyer: 
+https://docs.google.com/presentation/d/1iFRF-IeUADAyhQ46HNJl0bKzT9LDGe9vXl5J0cMcOn4/edit#slide=id.g53bdf91558_0_0
 
 ## Personalize your library
 
