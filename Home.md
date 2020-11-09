@@ -1,4 +1,4 @@
-Welcome to the Virtual-Library wiki!
+Welcome to the Bookworm wiki!
 ### Project report:
 https://docs.google.com/document/d/1PcBUz4Nr7Es77LRAxVBN1VMQY1Lk2TbgOiRd1B_wxFs/edit?usp=sharing
 
