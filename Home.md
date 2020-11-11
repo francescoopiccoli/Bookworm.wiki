@@ -5,6 +5,8 @@ https://docs.google.com/document/d/1PcBUz4Nr7Es77LRAxVBN1VMQY1Lk2TbgOiRd1B_wxFs/
 ### Product flyer: 
 https://docs.google.com/presentation/d/1iFRF-IeUADAyhQ46HNJl0bKzT9LDGe9vXl5J0cMcOn4/edit#slide=id.g53bdf91558_0_0
 
+### Trello board: https://trello.com/b/nlY8Un65/bookworm-1-sprint
+
 ## Personalize your library
 
 Bookworm is a piece of software that allows you to create your own virtual library, to keep track of your readings and your favourite books.
