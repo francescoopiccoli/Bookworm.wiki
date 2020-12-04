@@ -13,10 +13,8 @@ https://docs.google.com/document/d/1ea8y29E_WL5iJoGEcC8ybOcAk5AQt827c8QgMXkeA3A/
 
 
 ### SE presentation:
-####DOC
-https://docs.google.com/document/d/1By19v1STD1iCKYPLcntSI7jdv8kjrs0IQn521FEkBOk/edit
-####PPW
-https://docs.google.com/presentation/d/11T24qVDAXzCk7fD2mLW9fthWJjxd6rYZ2gCh7OTpoyQ/edit?usp=sharing
+DOC: https://docs.google.com/document/d/1By19v1STD1iCKYPLcntSI7jdv8kjrs0IQn521FEkBOk/edit
+PPW: https://docs.google.com/presentation/d/11T24qVDAXzCk7fD2mLW9fthWJjxd6rYZ2gCh7OTpoyQ/edit?usp=sharing
 
 ### Product flyer: 
 https://docs.google.com/presentation/d/1iFRF-IeUADAyhQ46HNJl0bKzT9LDGe9vXl5J0cMcOn4/edit#slide=id.g53bdf91558_0_0
