@@ -12,7 +12,7 @@ https://docs.google.com/document/d/15AbL1UYwPls8yEhvXSDBmJ6THRJj7Lls4TTwgQm_tNo/
 https://docs.google.com/document/d/1ea8y29E_WL5iJoGEcC8ybOcAk5AQt827c8QgMXkeA3A/edit
 
 
-### SE presentation
+### SE presentation:
 https://docs.google.com/document/d/1By19v1STD1iCKYPLcntSI7jdv8kjrs0IQn521FEkBOk/edit
 
 ### Product flyer: 
